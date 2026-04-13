@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan de Acción Intercomunal | DEFENSA ASISTENTES EDUCACIÓN</title>
+    <meta name="description" content="Portal de Transparencia y Acción para la defensa de los Asistentes de la Educación en el territorio SLEP Los Álamos. Unificación de las 7 comunas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-radial"></div>
+    
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="accent-text">DEFENSA</span> ASISTENTES
+            </div>
+            <ul class="nav-links">
+                <li><a href="#catastro">Catastro</a></li>
+                <li><a href="#legal">Legal</a></li>
+                <li><a href="#denuncia">Generador</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge fade-in">SLEP LOS ÁLAMOS • TERRITORIO UNIFICADO</div>
+            <h1 class="fade-in-up">Plan de Acción <span class="gradient-text">Intercomunal</span></h1>
+            <p class="hero-subtitle fade-in-up">"No solo traemos la ley en la mano, traemos el mapa exacto del incumplimiento del SLEP."</p>
+            <div class="hero-actions fade-in-up">
+                <a href="#catastro" class="btn primary">Iniciar Catastro</a>
+                <a href="#legal" class="btn secondary">Biblioteca Legal</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- SEMAFORO DE ALERTA -->
+        <section class="alert-section">
+            <div class="glass-card status-card">
+                <h3>Estado de Alerta Territorial</h3>
+                <div class="semaphore-container">
+                    <div class="semaphore active" id="semaforo-rojo">
+                        <div class="light red pulse"></div>
+                        <div class="label">EMERGENCIA ADMINISTRATIVA</div>
+                    </div>
+                </div>
+                <p class="status-desc">Plazo de encasillamiento vencido. Remuneraciones impagas detectadas en 4 de 7 comunas.</p>
+            </div>
+        </section>
+
+        <!-- FASE 1: CATASTRO -->
+        <section id="catastro" class="section">
+            <div class="section-header">
+                <span class="step-number">01</span>
+                <h2>Catastro Automatizado</h2>
+            </div>
+            <div class="glass-card generator-container" style="align-items: start;">
+                <div class="generator-info">
+                    <h3>Registro de Irregularidades</h3>
+                    <p>Usa este formulario para reportar tu situación en el SLEP. Los datos se envían automáticamente a nuestra base central, organizándose en hojas separadas <strong>por comuna</strong> para preparar la acción colectiva.</p>
+                    <ul class="feature-list">
+                        <li>Firma de anexos pendientes</li>
+                        <li>Problemas de remuneración</li>
+                        <li>Encasillamiento no informado</li>
+                    </ul>
+                    <div class="automation-preview" style="margin-top: 2rem; padding: 1.5rem; background: rgba(0,0,0,0.2); border-radius: 12px;">
+                        <div class="automation-icon" style="font-size: 2rem; margin-bottom: 0.5rem;">⚙️</div>
+                        <h4>Procesamiento en Tiempo Real</h4>
+                        <p style="font-size: 0.85rem;">La información alimenta el Dashboard de Resistencia de inmediato, fortaleciendo nuestra postura ante las autoridades.</p>
+                    </div>
+                </div>
+                <form id="catastro-form" class="generator-form">
+                    <div class="form-group">
+                        <label for="cat-nombre">Nombre Completo</label>
+                        <input type="text" id="cat-nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="cat-rut">RUT</label>
+                        <input type="text" id="cat-rut" name="rut" required placeholder="12.345.678-9">
+                    </div>
+                    <div class="form-group">
+                        <label for="cat-comuna">Comuna</label>
+                        <select id="cat-comuna" name="comuna" required>
+                            <option value="">Selecciona tu comuna</option>
+                            <option value="Parral">Parral</option>
+                            <option value="Cauquenes">Cauquenes</option>
+                            <option value="Chanco">Chanco</option>
+                            <option value="Pelluhue">Pelluhue</option>
+                            <option value="Linares">Linares</option>
+                            <option value="Longavi">Longaví</option>
+                            <option value="Retiro">Retiro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="cat-establecimiento">Establecimiento Educacional</label>
+                        <input type="text" id="cat-establecimiento" name="establecimiento" required placeholder="Liceo / Escuela">
+                    </div>
+                    <div class="form-group">
+                        <label for="cat-irregularidad">Tipo de Irregularidad Principal</label>
+                        <select id="cat-irregularidad" name="irregularidad" required>
+                            <option value="">Selecciona el problema principal</option>
+                            <option value="Remuneraciones impagas / mal calculadas">Remuneraciones impagas / mal calculadas</option>
+                            <option value="Falta de Anexo de Contrato">Falta de Anexo de Contrato</option>
+                            <option value="Error en Encasillamiento">Error en Encasillamiento</option>
+                            <option value="Vulneración de funciones (Art 23/24)">Vulneración de funciones (Art 23/24)</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn primary full-width" id="cat-submit" style="margin-top: 1rem;">Enviar Registro al Catastro</button>
+                    <p id="cat-status" style="display:none; margin-top: 1rem; font-size: 0.95rem; text-align: center; padding: 0.5rem; border-radius: 8px;"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- FASE 2: BIBLIOTECA -->
+        <section id="legal" class="section">
+            <div class="section-header">
+                <span class="step-number">02</span>
+                <h2>Biblioteca Legal</h2>
+            </div>
+            <div class="grid-3">
+                <div class="glass-card doc-card">
+                    <div class="doc-icon">⚖️</div>
+                    <h4>Ley 21.109</h4>
+                    <p>Estatuto que regula las condiciones de los Asistentes de la Educación.</p>
+                    <a href="#" class="doc-link">Ver Documento</a>
+                </div>
+                <div class="glass-card doc-card">
+                    <div class="doc-icon">📝</div>
+                    <h4>Art. 23 y 24</h4>
+                    <p>Sobre la escrituración de funciones y jornada laboral.</p>
+                    <a href="#" class="doc-link">Ver Detalle</a>
+                </div>
+                <div class="glass-card doc-card">
+                    <div class="doc-icon">📅</div>
+                    <h4>Art. Quinto Transitorio</h4>
+                    <p>Plazos legales para el proceso de encasillamiento.</p>
+                    <a href="#" class="doc-link">Ver Detalle</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FASE 3: GENERADOR -->
+        <section id="denuncia" class="section">
+            <div class="section-header">
+                <span class="step-number">03</span>
+                <h2>Generador de Denuncias</h2>
+            </div>
+            <div class="glass-card generator-container">
+                <div class="generator-info">
+                    <h3>Genera tu documento en un click</h3>
+                    <p>Ingresa tus datos para obtener el borrador legal listo para ser ingresado a Contraloría o la Inspección del Trabajo.</p>
+                </div>
+                <form id="denuncia-form" class="generator-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" placeholder="Ej. Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="rut">RUT</label>
+                        <input type="text" id="rut" placeholder="12.345.678-9">
+                    </div>
+                    <div class="form-group">
+                        <label for="comuna">Comuna</label>
+                        <select id="comuna">
+                            <option value="">Selecciona tu comuna</option>
+                            <option value="parral">Parral</option>
+                            <option value="cauquenes">Cauquenes</option>
+                            <option value="chanco">Chanco</option>
+                            <option value="pelluhue">Pelluhue</option>
+                            <option value="linares">Linares (Territorial)</option>
+                            <option value="longavi">Longaví</option>
+                            <option value="retiro">Retiro</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn primary">Generar Carta Tipo</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="section">
+            <div class="section-header">
+                <span class="step-number">04</span>
+                <h2>Dashboard de Resistencia</h2>
+            </div>
+            <div class="glass-card dashboard-empty">
+                <div class="chart-placeholder">
+                    <!-- Representación visual del dashboard -->
+                    <div class="bar-chart">
+                        <div class="bar" style="height: 80%;"></div>
+                        <div class="bar" style="height: 40%;"></div>
+                        <div class="bar" style="height: 60%;"></div>
+                        <div class="bar" style="height: 90%;"></div>
+                    </div>
+                </div>
+                <div class="dashboard-info">
+                    <h3>Visualización en tiempo real</h3>
+                    <p>Conectado directamente a Google Sheets vía Looker Studio. Datos unificados de las 7 comunas.</p>
+                    <div class="stats-mini">
+                        <div class="stat">
+                            <span class="number">642</span>
+                            <span class="label">Afectados</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">$124M</span>
+                            <span class="label">Deuda Est.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Mesa de Coordinación Intercomunal - SLEP Los Álamos</p>
+        <p class="vibe-text">"La tecnología es nuestro fuero digital"</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
